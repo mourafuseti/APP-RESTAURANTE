@@ -1,0 +1,60 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Atendimento" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">true</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+    </style>
+
+    <!-- Azul (padrão) -->
+    <style name="Theme.Atendimento" parent="Base.Theme.Atendimento">
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorSecondary">#FF6F00</item>
+        <item name="colorPrimaryContainer">#BBDEFB</item>
+        <item name="colorOnPrimaryContainer">#0D47A1</item>
+    </style>
+
+    <!-- Verde -->
+    <style name="Theme.Atendimento.Verde" parent="Base.Theme.Atendimento">
+        <item name="colorPrimary">#2E7D32</item>
+        <item name="colorSecondary">#E65100</item>
+        <item name="colorPrimaryContainer">#C8E6C9</item>
+        <item name="colorOnPrimaryContainer">#1B5E20</item>
+    </style>
+
+    <!-- Vermelho -->
+    <style name="Theme.Atendimento.Vermelho" parent="Base.Theme.Atendimento">
+        <item name="colorPrimary">#C62828</item>
+        <item name="colorSecondary">#1565C0</item>
+        <item name="colorPrimaryContainer">#FFCDD2</item>
+        <item name="colorOnPrimaryContainer">#B71C1C</item>
+    </style>
+
+    <!-- Roxo -->
+    <style name="Theme.Atendimento.Roxo" parent="Base.Theme.Atendimento">
+        <item name="colorPrimary">#6A1B9A</item>
+        <item name="colorSecondary">#E65100</item>
+        <item name="colorPrimaryContainer">#E1BEE7</item>
+        <item name="colorOnPrimaryContainer">#4A148C</item>
+    </style>
+
+    <!-- Laranja -->
+    <style name="Theme.Atendimento.Laranja" parent="Base.Theme.Atendimento">
+        <item name="colorPrimary">#E65100</item>
+        <item name="colorSecondary">#1565C0</item>
+        <item name="colorPrimaryContainer">#FFE0B2</item>
+        <item name="colorOnPrimaryContainer">#BF360C</item>
+    </style>
+
+    <!-- Escuro — dark mode (amber primary on dark background) -->
+    <style name="Theme.Atendimento.Escuro" parent="Base.Theme.Atendimento">
+        <item name="colorPrimary">#FFB300</item>
+        <item name="colorSecondary">#FF7043</item>
+        <item name="colorPrimaryContainer">#3E2723</item>
+        <item name="colorOnPrimaryContainer">#FFE082</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+    </style>
+
+</resources>

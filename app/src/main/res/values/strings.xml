@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">RestaurantePDV</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_mesas">Mesas</string>
+    <string name="nav_pdv">PDV</string>
+    <string name="nav_cardapio">Cardápio</string>
+    <string name="nav_caixa">Caixa</string>
+</resources>

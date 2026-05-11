@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_nav_home"
+        android:title="Início" />
+    <item android:id="@+id/nav_mesas"
+        android:icon="@drawable/ic_nav_mesas"
+        android:title="Mesas" />
+    <item android:id="@+id/nav_pdv"
+        android:icon="@drawable/ic_nav_pdv"
+        android:title="PDV" />
+    <item android:id="@+id/nav_cardapio"
+        android:icon="@drawable/ic_nav_cardapio"
+        android:title="Cardápio" />
+    <item android:id="@+id/nav_caixa"
+        android:icon="@drawable/ic_nav_caixa"
+        android:title="Caixa" />
+    <item android:id="@+id/nav_config"
+        android:icon="@drawable/ic_nav_config"
+        android:title="Config" />
+</menu>

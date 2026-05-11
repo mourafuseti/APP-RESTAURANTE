@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode overrides for the Escuro theme -->
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="on_surface">#E0E0E0</color>
+    <color name="on_surface_variant">#BDBDBD</color>
+    <color name="divider">#424242</color>
+    <color name="primary_container">#1A237E</color>
+    <color name="on_primary_container">#BBDEFB</color>
+    <color name="secondary_container">#4E342E</color>
+    <color name="on_secondary_container">#FFCCBC</color>
+</resources>

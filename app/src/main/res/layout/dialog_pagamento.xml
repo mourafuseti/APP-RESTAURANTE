@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Total -->
+        <TextView
+            android:id="@+id/tvTotalPagar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: R$ 0,00"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Forma de pagamento -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Forma de Pagamento"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgFormaPagamento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="12dp">
+
+            <RadioButton android:id="@+id/rbDinheiro"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="💵  Dinheiro" android:textSize="16sp" android:checked="true" />
+            <RadioButton android:id="@+id/rbPix"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="📱  PIX" android:textSize="16sp" />
+            <RadioButton android:id="@+id/rbCredito"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="💳  Cartão de Crédito" android:textSize="16sp" />
+            <RadioButton android:id="@+id/rbDebito"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="💳  Cartão de Débito" android:textSize="16sp" />
+            <RadioButton android:id="@+id/rbVoucher"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🎫  Voucher / Vale" android:textSize="16sp" />
+            <RadioButton android:id="@+id/rbMisto"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🔀  Misto" android:textSize="16sp" />
+        </RadioGroup>
+
+        <!-- Valor recebido (só aparece para dinheiro/misto) -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layoutValorRecebido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Valor Recebido (R$)"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="8dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etValorRecebido"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Troco calculado -->
+        <TextView
+            android:id="@+id/tvTroco"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:textColor="@color/mesa_livre"
+            android:textStyle="bold"
+            android:gravity="end" />
+
+    </LinearLayout>
+</ScrollView>
